@@ -1,5 +1,5 @@
 ## Using the Additional Loot Tables mod
-* Install the mod **Additional Loot Tables**.
+* Install the mod [Additional Loot Tables](https://minecraft.curseforge.com/projects/additional-loot-tables).
 * Use https://tutorials.darkhax.net/pages/loot_table_data/ to figure out which files to create.
 * Use http://minecraft.tools/en/loots.php to generate the loot table file.
   * The drop down won't contain the Diamond Nugget so you will meed to replace whichever material you chose (e.g. minecraft:cobblestone) with diamondnugget:diamond_nugget.
